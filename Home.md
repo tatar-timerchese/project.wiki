@@ -12,7 +12,7 @@ WIKI
 создаем Wiki
 распределяем роли
 
- [[my internal link|Table]]
+[[таблица с планом|Table]]
 
 13.02.2023 - 20.02.2023
 use_case
