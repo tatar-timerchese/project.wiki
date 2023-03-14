@@ -1,3 +1,3 @@
 Таблица нашего проекта 
 
-![photo1678741555](https://user-images.githubusercontent.com/113592984/224843006-a2f3402d-7118-46b5-b394-0713e5119910.jpeg)
+![image](https://user-images.githubusercontent.com/115158141/224930208-85eae30a-d707-4742-95bc-3ff929a10012.png)
